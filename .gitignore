@@ -1,0 +1,18 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+runs/
+.pytest_cache/
+
+agent_harness/_last_run/
+runs_archive_*/
+usage.db
+*.db

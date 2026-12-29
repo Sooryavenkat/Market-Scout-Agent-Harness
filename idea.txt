@@ -1,0 +1,49 @@
+Market Scout AI
+
+Visual Hyperlocal Location Intelligence Powered by an Agent Harness
+
+1. The Problem
+
+Opening a brick-and-mortar business (coffee shop, dental clinic, gym, salon, retail store) carries heavy upfront capital and lease risk. Yet most independent founders choose a suburb or PIN code on gut feeling, word of mouth, or a generic AI prompt with no real local evidence.
+
+There is no simple, data-backed way for a non-technical founder to see a target neighborhood clearly:
+• No grounded demographic picture: how many people live there, how dense it is, who they are.
+• No infrastructure context: the offices, colleges, transit stops, hospitals and parking that drive footfall.
+• No structured view of competitors: who they are, where they sit, their ratings and price tier.
+
+So founders guess, or skip the analysis, instead of starting their on-the-ground due diligence with real evidence.
+
+2. The Solution
+
+Market Scout AI is a simple, prompt-driven location research tool. The user enters a business type and a PIN code or suburb (for example: "Specialty coffee shop in 600116 / Porur").
+
+The tool gathers real local data from three sources:
+• Population and demographics (WorldPop)
+• Nearby infrastructure (OpenStreetMap)
+• Existing competitors (Google Maps)
+
+and turns it into:
+• A Visual Market Diagram (X-Y-Z): X = competitive saturation, Y = infrastructure and demand pull, Z = demographic fit.
+• A Competitor & Neighborhood Table: neighborhood summary plus real competitors with address, category, rating, review count and price tier.
+• An optional Detailed Report (downloadable) that explains the scores and suggests what to check on the ground.
+• Export of the competitor list (CSV or PDF) to take on site visits.
+
+The numbers and scores come from the data and plain calculation. AI is used only to interpret the business type and to write the summary and report.
+
+3. Experience Flow
+
+Stage 1: Prompt bar. The user enters a business type and a PIN code / suburb, then clicks [ Run Market Scout Audit → ].
+
+Stage 2: Live progress. The screen shows each step as it completes: Census & Demographics, OpenStreetMap Anchors, Google Maps Competitors, Scoring & Summary.
+
+Stage 3: Results. The X-Y-Z diagram, neighborhood summary, competitor table, and buttons to export the list or generate the detailed report.
+
+4. How It Gets Built
+
+Phase 1: Data Sources. Choose and verify the data sources.
+Phase 2: Agent Harness. The research engine that gathers data, calculates scores and writes the summary.
+Phase 3: Metrics & Scoring. Exact definitions of the metrics and the X-Y-Z scores.
+Phase 4: Local UI. The web interface, export and report, running on the user's own machine.
+Phase 5: Cloud Hosting. Caching, database, accounts and hosting, only when the product moves from local to public use.
+
+Phases 1-4 give a complete working product locally. Phase 5 comes only after that.

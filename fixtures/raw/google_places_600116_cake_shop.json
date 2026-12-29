@@ -1,0 +1,1019 @@
+[
+ {
+  "request": {
+   "textQuery": "cake shop in 600116 Chennai",
+   "pageSize": 2,
+   "regionCode": "IN"
+  },
+  "status": 200,
+  "response": {
+   "places": [
+    {
+     "id": "ChIJYac13XJhUjoR-NbwjqvAlxg",
+     "types": [
+      "cake_shop",
+      "bakery",
+      "food_store",
+      "wholesaler",
+      "food",
+      "manufacturer",
+      "point_of_interest",
+      "store",
+      "service",
+      "establishment"
+     ],
+     "formattedAddress": "Near, MGR Flyover, opp. to indian bank, Nethaji Nagar, Ramakrishna Nagar, Porur, Chennai, Tamil Nadu 600116",
+     "addressComponents": [
+      {
+       "longText": "Near",
+       "shortText": "Near",
+       "types": [
+        "street_number"
+       ],
+       "languageCode": "en-US"
+      },
+      {
+       "longText": "indian bank",
+       "shortText": "indian bank",
+       "types": [
+        "landmark"
+       ],
+       "languageCode": "en"
+      },
+      {
+       "longText": "MGR Flyover",
+       "shortText": "MGR Flyover",
+       "types": [
+        "route"
+       ],
+       "languageCode": "en"
+      },
+      {
+       "longText": "Nethaji Nagar",
+       "shortText": "Nethaji Nagar",
+       "types": [
+        "sublocality_level_3",
+        "sublocality",
+        "political"
+       ],
+       "languageCode": "en"
+      },
+      {
+       "longText": "Ramakrishna Nagar",
+       "shortText": "Ramakrishna Nagar",
+       "types": [
+        "sublocality_level_2",
+        "sublocality",
+        "political"
+       ],
+       "languageCode": "en"
+      },
+      {
+       "longText": "Porur",
+       "shortText": "Porur",
+       "types": [
+        "sublocality_level_1",
+        "sublocality",
+        "political"
+       ],
+       "languageCode": "en"
+      },
+      {
+       "longText": "Chennai",
+       "shortText": "Chennai",
+       "types": [
+        "locality",
+        "political"
+       ],
+       "languageCode": "en"
+      },
+      {
+       "longText": "Maduravoyal",
+       "shortText": "Maduravoyal",
+       "types": [
+        "administrative_area_level_4",
+        "political"
+       ],
+       "languageCode": "en"
+      },
+      {
+       "longText": "Chennai",
+       "shortText": "Chennai",
+       "types": [
+        "administrative_area_level_3",
+        "political"
+       ],
+       "languageCode": "en"
+      },
+      {
+       "longText": "Tamil Nadu",
+       "shortText": "TN",
+       "types": [
+        "administrative_area_level_1",
+        "political"
+       ],
+       "languageCode": "en"
+      },
+      {
+       "longText": "India",
+       "shortText": "IN",
+       "types": [
+        "country",
+        "political"
+       ],
+       "languageCode": "en"
+      },
+      {
+       "longText": "600116",
+       "shortText": "600116",
+       "types": [
+        "postal_code"
+       ],
+       "languageCode": "en-US"
+      }
+     ],
+     "location": {
+      "latitude": 13.034631599999999,
+      "longitude": 80.15901149999999
+     },
+     "rating": 4.3,
+     "googleMapsUri": "https://maps.google.com/?cid=1772096821463668472&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+     "websiteUri": "http://www.fbcakes.com/",
+     "regularOpeningHours": {
+      "openNow": true,
+      "periods": [
+       {
+        "open": {
+         "day": 0,
+         "hour": 9,
+         "minute": 0
+        },
+        "close": {
+         "day": 1,
+         "hour": 0,
+         "minute": 0
+        }
+       },
+       {
+        "open": {
+         "day": 1,
+         "hour": 9,
+         "minute": 0
+        },
+        "close": {
+         "day": 2,
+         "hour": 0,
+         "minute": 0
+        }
+       },
+       {
+        "open": {
+         "day": 2,
+         "hour": 9,
+         "minute": 0
+        },
+        "close": {
+         "day": 3,
+         "hour": 0,
+         "minute": 0
+        }
+       },
+       {
+        "open": {
+         "day": 3,
+         "hour": 9,
+         "minute": 0
+        },
+        "close": {
+         "day": 4,
+         "hour": 0,
+         "minute": 0
+        }
+       },
+       {
+        "open": {
+         "day": 4,
+         "hour": 9,
+         "minute": 0
+        },
+        "close": {
+         "day": 5,
+         "hour": 0,
+         "minute": 0
+        }
+       },
+       {
+        "open": {
+         "day": 5,
+         "hour": 9,
+         "minute": 0
+        },
+        "close": {
+         "day": 6,
+         "hour": 0,
+         "minute": 0
+        }
+       },
+       {
+        "open": {
+         "day": 6,
+         "hour": 9,
+         "minute": 0
+        },
+        "close": {
+         "day": 0,
+         "hour": 0,
+         "minute": 0
+        }
+       }
+      ],
+      "weekdayDescriptions": [
+       "Monday: 9:00 AM – 12:00 AM",
+       "Tuesday: 9:00 AM – 12:00 AM",
+       "Wednesday: 9:00 AM – 12:00 AM",
+       "Thursday: 9:00 AM – 12:00 AM",
+       "Friday: 9:00 AM – 12:00 AM",
+       "Saturday: 9:00 AM – 12:00 AM",
+       "Sunday: 9:00 AM – 12:00 AM"
+      ],
+      "nextCloseTime": "2026-12-28T18:30:00Z"
+     },
+     "businessStatus": "OPERATIONAL",
+     "priceLevel": "PRICE_LEVEL_MODERATE",
+     "userRatingCount": 858,
+     "displayName": {
+      "text": "FB Cakes Porur",
+      "languageCode": "en"
+     },
+     "primaryType": "cake_shop",
+     "shortFormattedAddress": "Near, MGR Flyover, indian bank, Nethaji Nagar, Ramakrishna Nagar, Porur, Chennai",
+     "priceRange": {
+      "startPrice": {
+       "currencyCode": "INR",
+       "units": "400"
+      },
+      "endPrice": {
+       "currencyCode": "INR",
+       "units": "1600"
+      }
+     }
+    },
+    {
+     "id": "ChIJWdsj0nthUjoR1KJ1hjIFcRk",
+     "types": [
+      "cake_shop",
+      "bakery",
+      "food_store",
+      "wholesaler",
+      "food",
+      "manufacturer",
+      "point_of_interest",
+      "store",
+      "service",
+      "establishment"
+     ],
+     "formattedAddress": "5/2, Trunk Rd, Ramakrishna Nagar, Porur, Chennai, Tamil Nadu 600116",
+     "addressComponents": [
+      {
+       "longText": "5/2",
+       "shortText": "5/2",
+       "types": [
+        "street_number"
+       ],
+       "languageCode": "en-US"
+      },
+      {
+       "longText": "Trunk Road",
+       "shortText": "Trunk Rd",
+       "types": [
+        "route"
+       ],
+       "languageCode": "en"
+      },
+      {
+       "longText": "Ramakrishna Nagar",
+       "shortText": "Ramakrishna Nagar",
+       "types": [
+        "sublocality_level_2",
+        "sublocality",
+        "political"
+       ],
+       "languageCode": "en"
+      },
+      {
+       "longText": "Porur",
+       "shortText": "Porur",
+       "types": [
+        "sublocality_level_1",
+        "sublocality",
+        "political"
+       ],
+       "languageCode": "en"
+      },
+      {
+       "longText": "Chennai",
+       "shortText": "Chennai",
+       "types": [
+        "locality",
+        "political"
+       ],
+       "languageCode": "en"
+      },
+      {
+       "longText": "Maduravoyal",
+       "shortText": "Maduravoyal",
+       "types": [
+        "administrative_area_level_4",
+        "political"
+       ],
+       "languageCode": "en"
+      },
+      {
+       "longText": "Chennai",
+       "shortText": "Chennai",
+       "types": [
+        "administrative_area_level_3",
+        "political"
+       ],
+       "languageCode": "en"
+      },
+      {
+       "longText": "Tamil Nadu",
+       "shortText": "TN",
+       "types": [
+        "administrative_area_level_1",
+        "political"
+       ],
+       "languageCode": "en"
+      },
+      {
+       "longText": "India",
+       "shortText": "IN",
+       "types": [
+        "country",
+        "political"
+       ],
+       "languageCode": "en"
+      },
+      {
+       "longText": "600116",
+       "shortText": "600116",
+       "types": [
+        "postal_code"
+       ],
+       "languageCode": "en-US"
+      }
+     ],
+     "location": {
+      "latitude": 13.0345243,
+      "longitude": 80.15688250000001
+     },
+     "rating": 4.8,
+     "googleMapsUri": "https://maps.google.com/?cid=1833252237878862548&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+     "websiteUri": "https://www.jeeboombaacakes.com/",
+     "regularOpeningHours": {
+      "openNow": true,
+      "periods": [
+       {
+        "open": {
+         "day": 0,
+         "hour": 9,
+         "minute": 0
+        },
+        "close": {
+         "day": 0,
+         "hour": 23,
+         "minute": 30
+        }
+       },
+       {
+        "open": {
+         "day": 1,
+         "hour": 9,
+         "minute": 0
+        },
+        "close": {
+         "day": 1,
+         "hour": 23,
+         "minute": 30
+        }
+       },
+       {
+        "open": {
+         "day": 2,
+         "hour": 9,
+         "minute": 0
+        },
+        "close": {
+         "day": 2,
+         "hour": 23,
+         "minute": 30
+        }
+       },
+       {
+        "open": {
+         "day": 3,
+         "hour": 9,
+         "minute": 0
+        },
+        "close": {
+         "day": 3,
+         "hour": 23,
+         "minute": 30
+        }
+       },
+       {
+        "open": {
+         "day": 4,
+         "hour": 9,
+         "minute": 0
+        },
+        "close": {
+         "day": 4,
+         "hour": 23,
+         "minute": 30
+        }
+       },
+       {
+        "open": {
+         "day": 5,
+         "hour": 9,
+         "minute": 0
+        },
+        "close": {
+         "day": 5,
+         "hour": 23,
+         "minute": 30
+        }
+       },
+       {
+        "open": {
+         "day": 6,
+         "hour": 9,
+         "minute": 0
+        },
+        "close": {
+         "day": 6,
+         "hour": 23,
+         "minute": 30
+        }
+       }
+      ],
+      "weekdayDescriptions": [
+       "Monday: 9:00 AM – 11:30 PM",
+       "Tuesday: 9:00 AM – 11:30 PM",
+       "Wednesday: 9:00 AM – 11:30 PM",
+       "Thursday: 9:00 AM – 11:30 PM",
+       "Friday: 9:00 AM – 11:30 PM",
+       "Saturday: 9:00 AM – 11:30 PM",
+       "Sunday: 9:00 AM – 11:30 PM"
+      ],
+      "nextCloseTime": "2026-12-28T18:00:00Z"
+     },
+     "businessStatus": "OPERATIONAL",
+     "priceLevel": "PRICE_LEVEL_EXPENSIVE",
+     "userRatingCount": 842,
+     "displayName": {
+      "text": "Jee Boom Baa Cakes Porur",
+      "languageCode": "en"
+     },
+     "primaryType": "cake_shop",
+     "shortFormattedAddress": "PRR Complex, 5/2, Trunk Rd, Ramakrishna Nagar, Porur, Chennai",
+     "priceRange": {
+      "startPrice": {
+       "currencyCode": "INR",
+       "units": "800"
+      },
+      "endPrice": {
+       "currencyCode": "INR",
+       "units": "2000"
+      }
+     }
+    }
+   ],
+   "nextPageToken": "Af18TIqdonOa63ioAKRUgNZhcvMmh8wWp6n1-dG-0YfsA3anW7ggoBrhUkzIBxO2fjootD8CLFakuDx2SKIonfhdKx9YmYxVd5AyVkAWBSl_wmcrocQmWbrCCDU8yBb6n81BRpwyqHdi_dQbX830HPV9"
+  }
+ },
+ {
+  "request": {
+   "textQuery": "cake shop in 600116 Chennai",
+   "pageSize": 2,
+   "regionCode": "IN",
+   "pageToken": "Af18TIqdonOa63ioAKRUgNZhcvMmh8wWp6n1-dG-0YfsA3anW7ggoBrhUkzIBxO2fjootD8CLFakuDx2SKIonfhdKx9YmYxVd5AyVkAWBSl_wmcrocQmWbrCCDU8yBb6n81BRpwyqHdi_dQbX830HPV9"
+  },
+  "status": 200,
+  "response": {
+   "places": [
+    {
+     "id": "ChIJNzr_WwBhUjoRlYXakMDdj2w",
+     "types": [
+      "bakery",
+      "cake_shop",
+      "cafe",
+      "pastry_shop",
+      "dessert_shop",
+      "confectionery",
+      "food_store",
+      "manufacturer",
+      "wholesaler",
+      "store",
+      "service",
+      "point_of_interest",
+      "food",
+      "establishment"
+     ],
+     "formattedAddress": "No 24, New, Trunk Rd, next to Go Gas, opposite State Bank Of India, Nethaji Nagar, Ramakrishna Nagar, Porur, Chennai, Tamil Nadu 600116",
+     "addressComponents": [
+      {
+       "longText": "No 24",
+       "shortText": "No 24",
+       "types": [
+        "subpremise"
+       ],
+       "languageCode": "en"
+      },
+      {
+       "longText": "New",
+       "shortText": "New",
+       "types": [
+        "street_number"
+       ],
+       "languageCode": "en-US"
+      },
+      {
+       "longText": "Go Gas",
+       "shortText": "Go Gas",
+       "types": [
+        "landmark"
+       ],
+       "languageCode": "en"
+      },
+      {
+       "longText": "TVS Bike Showroom",
+       "shortText": "TVS Bike Showroom",
+       "types": [
+        "landmark"
+       ],
+       "languageCode": "en"
+      },
+      {
+       "longText": "State Bank Of India",
+       "shortText": "State Bank Of India",
+       "types": [
+        "landmark"
+       ],
+       "languageCode": "en"
+      },
+      {
+       "longText": "Trunk Road",
+       "shortText": "Trunk Rd",
+       "types": [
+        "route"
+       ],
+       "languageCode": "en"
+      },
+      {
+       "longText": "Nethaji Nagar",
+       "shortText": "Nethaji Nagar",
+       "types": [
+        "sublocality_level_3",
+        "sublocality",
+        "political"
+       ],
+       "languageCode": "en"
+      },
+      {
+       "longText": "Ramakrishna Nagar",
+       "shortText": "Ramakrishna Nagar",
+       "types": [
+        "sublocality_level_2",
+        "sublocality",
+        "political"
+       ],
+       "languageCode": "en"
+      },
+      {
+       "longText": "Porur",
+       "shortText": "Porur",
+       "types": [
+        "sublocality_level_1",
+        "sublocality",
+        "political"
+       ],
+       "languageCode": "en"
+      },
+      {
+       "longText": "Chennai",
+       "shortText": "Chennai",
+       "types": [
+        "locality",
+        "political"
+       ],
+       "languageCode": "en"
+      },
+      {
+       "longText": "Maduravoyal",
+       "shortText": "Maduravoyal",
+       "types": [
+        "administrative_area_level_4",
+        "political"
+       ],
+       "languageCode": "en"
+      },
+      {
+       "longText": "Chennai",
+       "shortText": "Chennai",
+       "types": [
+        "administrative_area_level_3",
+        "political"
+       ],
+       "languageCode": "en"
+      },
+      {
+       "longText": "Tamil Nadu",
+       "shortText": "TN",
+       "types": [
+        "administrative_area_level_1",
+        "political"
+       ],
+       "languageCode": "en"
+      },
+      {
+       "longText": "India",
+       "shortText": "IN",
+       "types": [
+        "country",
+        "political"
+       ],
+       "languageCode": "en"
+      },
+      {
+       "longText": "600116",
+       "shortText": "600116",
+       "types": [
+        "postal_code"
+       ],
+       "languageCode": "en-US"
+      }
+     ],
+     "location": {
+      "latitude": 13.0346003,
+      "longitude": 80.1587581
+     },
+     "rating": 4.7,
+     "googleMapsUri": "https://maps.google.com/?cid=7822714896899540373&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+     "websiteUri": "https://order.theobroma.in/order/theobroma-porur-chennai",
+     "regularOpeningHours": {
+      "openNow": true,
+      "periods": [
+       {
+        "open": {
+         "day": 0,
+         "hour": 8,
+         "minute": 0
+        },
+        "close": {
+         "day": 1,
+         "hour": 0,
+         "minute": 0
+        }
+       },
+       {
+        "open": {
+         "day": 1,
+         "hour": 8,
+         "minute": 0
+        },
+        "close": {
+         "day": 2,
+         "hour": 0,
+         "minute": 0
+        }
+       },
+       {
+        "open": {
+         "day": 2,
+         "hour": 8,
+         "minute": 0
+        },
+        "close": {
+         "day": 3,
+         "hour": 0,
+         "minute": 0
+        }
+       },
+       {
+        "open": {
+         "day": 3,
+         "hour": 8,
+         "minute": 0
+        },
+        "close": {
+         "day": 4,
+         "hour": 0,
+         "minute": 0
+        }
+       },
+       {
+        "open": {
+         "day": 4,
+         "hour": 8,
+         "minute": 0
+        },
+        "close": {
+         "day": 5,
+         "hour": 0,
+         "minute": 0
+        }
+       },
+       {
+        "open": {
+         "day": 5,
+         "hour": 8,
+         "minute": 0
+        },
+        "close": {
+         "day": 6,
+         "hour": 0,
+         "minute": 0
+        }
+       },
+       {
+        "open": {
+         "day": 6,
+         "hour": 8,
+         "minute": 0
+        },
+        "close": {
+         "day": 0,
+         "hour": 0,
+         "minute": 0
+        }
+       }
+      ],
+      "weekdayDescriptions": [
+       "Monday: 8:00 AM – 12:00 AM",
+       "Tuesday: 8:00 AM – 12:00 AM",
+       "Wednesday: 8:00 AM – 12:00 AM",
+       "Thursday: 8:00 AM – 12:00 AM",
+       "Friday: 8:00 AM – 12:00 AM",
+       "Saturday: 8:00 AM – 12:00 AM",
+       "Sunday: 8:00 AM – 12:00 AM"
+      ],
+      "nextCloseTime": "2026-12-28T18:30:00Z"
+     },
+     "businessStatus": "OPERATIONAL",
+     "priceLevel": "PRICE_LEVEL_MODERATE",
+     "userRatingCount": 698,
+     "displayName": {
+      "text": "Theobroma Bakery and Cake Shop - Porur,Chennai",
+      "languageCode": "en"
+     },
+     "primaryType": "bakery",
+     "shortFormattedAddress": "No 24, New, Trunk Rd, Go Gas, State Bank Of India, Nethaji Nagar, Ramakrishna Nagar, Porur, Chennai",
+     "priceRange": {
+      "startPrice": {
+       "currencyCode": "INR",
+       "units": "200"
+      },
+      "endPrice": {
+       "currencyCode": "INR",
+       "units": "1000"
+      }
+     }
+    },
+    {
+     "id": "ChIJ5____xthUjoR1vWeV35nqyc",
+     "types": [
+      "cake_shop",
+      "bakery",
+      "food_store",
+      "manufacturer",
+      "wholesaler",
+      "store",
+      "service",
+      "point_of_interest",
+      "food",
+      "establishment"
+     ],
+     "formattedAddress": "195, Trunk Rd, Indrani Nagar, Theru Veedhi Amman Koil Streets, Porur, Chennai, Tamil Nadu 600116",
+     "addressComponents": [
+      {
+       "longText": "195",
+       "shortText": "195",
+       "types": [
+        "street_number"
+       ],
+       "languageCode": "en-US"
+      },
+      {
+       "longText": "Trunk Road",
+       "shortText": "Trunk Rd",
+       "types": [
+        "route"
+       ],
+       "languageCode": "en"
+      },
+      {
+       "longText": "Indrani Nagar",
+       "shortText": "Indrani Nagar",
+       "types": [
+        "sublocality_level_3",
+        "sublocality",
+        "political"
+       ],
+       "languageCode": "en"
+      },
+      {
+       "longText": "Theru Veedhi Amman Koil Streets",
+       "shortText": "Theru Veedhi Amman Koil Streets",
+       "types": [
+        "sublocality_level_2",
+        "sublocality",
+        "political"
+       ],
+       "languageCode": "en"
+      },
+      {
+       "longText": "Porur",
+       "shortText": "Porur",
+       "types": [
+        "sublocality_level_1",
+        "sublocality",
+        "political"
+       ],
+       "languageCode": "en"
+      },
+      {
+       "longText": "Chennai",
+       "shortText": "Chennai",
+       "types": [
+        "locality",
+        "political"
+       ],
+       "languageCode": "en"
+      },
+      {
+       "longText": "Maduravoyal",
+       "shortText": "Maduravoyal",
+       "types": [
+        "administrative_area_level_4",
+        "political"
+       ],
+       "languageCode": "en"
+      },
+      {
+       "longText": "Chennai",
+       "shortText": "Chennai",
+       "types": [
+        "administrative_area_level_3",
+        "political"
+       ],
+       "languageCode": "en"
+      },
+      {
+       "longText": "Tamil Nadu",
+       "shortText": "TN",
+       "types": [
+        "administrative_area_level_1",
+        "political"
+       ],
+       "languageCode": "en"
+      },
+      {
+       "longText": "India",
+       "shortText": "IN",
+       "types": [
+        "country",
+        "political"
+       ],
+       "languageCode": "en"
+      },
+      {
+       "longText": "600116",
+       "shortText": "600116",
+       "types": [
+        "postal_code"
+       ],
+       "languageCode": "en-US"
+      }
+     ],
+     "location": {
+      "latitude": 13.0336163,
+      "longitude": 80.16084
+     },
+     "rating": 4.3,
+     "googleMapsUri": "https://maps.google.com/?cid=2858492180830287318&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+     "regularOpeningHours": {
+      "openNow": true,
+      "periods": [
+       {
+        "open": {
+         "day": 0,
+         "hour": 9,
+         "minute": 0
+        },
+        "close": {
+         "day": 0,
+         "hour": 21,
+         "minute": 30
+        }
+       },
+       {
+        "open": {
+         "day": 1,
+         "hour": 9,
+         "minute": 0
+        },
+        "close": {
+         "day": 1,
+         "hour": 22,
+         "minute": 0
+        }
+       },
+       {
+        "open": {
+         "day": 2,
+         "hour": 9,
+         "minute": 0
+        },
+        "close": {
+         "day": 2,
+         "hour": 22,
+         "minute": 0
+        }
+       },
+       {
+        "open": {
+         "day": 3,
+         "hour": 9,
+         "minute": 0
+        },
+        "close": {
+         "day": 3,
+         "hour": 22,
+         "minute": 0
+        }
+       },
+       {
+        "open": {
+         "day": 4,
+         "hour": 9,
+         "minute": 0
+        },
+        "close": {
+         "day": 4,
+         "hour": 22,
+         "minute": 0
+        }
+       },
+       {
+        "open": {
+         "day": 5,
+         "hour": 9,
+         "minute": 0
+        },
+        "close": {
+         "day": 5,
+         "hour": 22,
+         "minute": 0
+        }
+       },
+       {
+        "open": {
+         "day": 6,
+         "hour": 9,
+         "minute": 0
+        },
+        "close": {
+         "day": 6,
+         "hour": 22,
+         "minute": 0
+        }
+       }
+      ],
+      "weekdayDescriptions": [
+       "Monday: 9:00 AM – 10:00 PM",
+       "Tuesday: 9:00 AM – 10:00 PM",
+       "Wednesday: 9:00 AM – 10:00 PM",
+       "Thursday: 9:00 AM – 10:00 PM",
+       "Friday: 9:00 AM – 10:00 PM",
+       "Saturday: 9:00 AM – 10:00 PM",
+       "Sunday: 9:00 AM – 9:30 PM"
+      ],
+      "nextCloseTime": "2026-12-28T16:30:00Z"
+     },
+     "businessStatus": "OPERATIONAL",
+     "userRatingCount": 310,
+     "displayName": {
+      "text": "Cakes and Berrys",
+      "languageCode": "en"
+     },
+     "primaryType": "cake_shop",
+     "shortFormattedAddress": "195, Trunk Rd, Indrani Nagar, Theru Veedhi Amman Koil Streets, Porur, Chennai"
+    }
+   ],
+   "nextPageToken": "Af18TIq3dKQjGnU6WlMwFdxjJGGFUvs7NcrgVLt7EhcH42DnWh04FJ8Ci4x4DbyG4ugBtrTXyXgz2MuaGmqLEhsUXTRPQsV4WtB8ESYne-ahnFvCpwjoSWRr-2yPRnAeK8kpxm6R9zVCTtQITBHqR_hKui2BkDDVDGdjNrenbrQO6jxyDCsepjPfeA8n18_AV6xGzp2wnBNNrABrC6ncGj0ghu-PNKoaON3feg"
+  }
+ }
+]

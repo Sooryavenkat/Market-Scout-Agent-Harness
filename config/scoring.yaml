@@ -1,0 +1,41 @@
+version: 2   # provisional street-level calibration (2026-12-29, 6 street-level scans in Chennai, Bengaluru, Mumbai); see Phase 3, Section 5
+ranges:
+  competitors_per_10k:   [0, 15]
+  established_share_pct: [0, 40]
+  competitors_substitute: [0, 60]   # per standard area (below); counts are scaled to it so different scan sizes compare
+  target_age_share_pct:  [15, 45]   # legacy (raw share); only used if the per-year value is missing
+  target_age_share_per_year_pct: [1.0, 2.0]   # share of residents in the target band divided by the band's width in years
+  density:               [1000, 20000]
+  anchor_density:        # per km2 of the anchor search circle
+    offices:   [0, 10]
+    education: [0, 4]
+    transit:   [0, 12]
+    hospitals: [0, 5]
+    parking:   [0, 3]
+weights:
+  x: { competitors_per_10k: 0.5, established_share_pct: 0.3, competitors_substitute: 0.2 }
+  z: { target_age_share_pct: 0.6, density: 0.4 }
+  y_default: { offices: 0.25, education: 0.2, transit: 0.25, hospitals: 0.15, parking: 0.15 }
+established: { min_rating: 4.3, min_reviews: 200 }
+standard_area_km2: 16.0     # a 2 km radius square (4 km x 4 km): the standard analysis area
+anchors: { radius_m: 1500, min_categories: 2 }   # Y is NA if fewer than this many OSM categories came back
+places: { tile_depth: 2 }   # split a capped (60-result) search into 4 quarters, up to 2 levels
+limits:
+  max_places_requests: 30
+  max_llm_calls: 4
+  run_timeout_s: 150
+  places_timeout_s: 90
+  max_osm_geocode: 6      # per scan (counted as worst case: MCP + Nominatim fallback = 2 per lookup)
+  max_osm_overpass: 10    # per scan (one anchors bundle = 5 Overpass calls)
+  max_worldpop: 4         # per scan (one lookup = 2 requests)
+  layer_timeout_s: 30
+  osm_call_timeout_s: 25
+
+# Usage limits (market_scout/usage.py). OFF locally; turn on with enabled: true or env QUOTAS=1. Kill switch: env KILL_SWITCH=1.
+quotas:
+  enabled: false
+  per_user_daily: { scans: 3 }
+  global_monthly: { scans: 3000, places: 20000, llm: 8000, osm_overpass: 20000, osm_geocode: 6000, worldpop: 6000 }
+  warn_at: 0.8             # the summary flags a service at 80% of its monthly cap
+  rate_per_minute: 6       # scans per IP address per minute (server.py)
+  max_concurrent_scans: 4  # at once on this server (server.py)

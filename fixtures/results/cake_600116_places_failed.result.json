@@ -1,0 +1,144 @@
+{
+ "query": {
+  "business_type": "Cake Shop",
+  "location_input": "600116",
+  "resolved": {
+   "display_name": "600116, Zone 11 Valasaravakkam, Chennai, Chennai Metropolitan Area, Maduravoyal, Chennai District, Tamil Nadu, India",
+   "lat": 13.0326892,
+   "lng": 80.1607634,
+   "bbox": [
+    12.9874806,
+    13.0778978,
+    80.1146548,
+    80.2068726
+   ]
+  }
+ },
+ "xyz_scores": {
+  "x_saturation_friction": null,
+  "y_infrastructure_pull": 72.2,
+  "z_demographic_fit": 50.2
+ },
+ "xyz_status": {
+  "x": "null",
+  "y": "partial",
+  "z": "ok"
+ },
+ "y_weights": {
+  "offices": 0.2,
+  "education": 0.2,
+  "transit": 0.2,
+  "hospitals": 0.2,
+  "parking": 0.2
+ },
+ "score_inputs": {
+  "area_km2": 100.67,
+  "population": 815813,
+  "density": 8104.2,
+  "target_age_share_pct": 34.7,
+  "competitors_direct": null,
+  "competitors_substitute": null,
+  "competitors_per_10k": null,
+  "established_share_pct": null,
+  "anchor_area_km2": 3.14,
+  "search_cap_hit": false,
+  "anchor_density": {
+   "offices": null,
+   "education": 1.91,
+   "transit": null,
+   "hospitals": 1.592,
+   "parking": 0.637
+  },
+  "anchor_count": {
+   "offices": null,
+   "education": 6,
+   "transit": null,
+   "hospitals": 5,
+   "parking": 2
+  }
+ },
+ "neighborhood_summary": {
+  "population": 815813,
+  "density_per_sq_km": 8104.2,
+  "target_age_share_pct": 34.7,
+  "land_use_mix": null,
+  "anchors": {
+   "offices": null,
+   "education": 6,
+   "transit": null,
+   "hospitals": 5,
+   "parking": 2
+  },
+  "anchor_radius_m": 1000,
+  "narrative": "About 815,813 people live in the search area (density 8,104 per km²). 34.7% of residents are in the target age band. Mapped anchors nearby: education 6, hospitals 5, parking 2. Not available (NA): offices, transit. Competitor data is unavailable (NA).",
+  "verdict_line": "Competition friction X NA, demand pull Y 72.2, demographic fit Z 50.2.",
+  "key_drivers": [
+   {
+    "metric": "target_age_share_pct",
+    "note": "Residents in the target age band (percent): 34.7."
+   },
+   {
+    "metric": "density",
+    "note": "Residents per km²: 8,104."
+   },
+   {
+    "metric": "population",
+    "note": "Residents in the search area: 815,813."
+   }
+  ]
+ },
+ "competitors": [],
+ "expansion": {
+  "normalized_business_type": "cake shop",
+  "direct_queries": [
+   "cake shop",
+   "bakery"
+  ],
+  "substitute_queries": [
+   "dessert shop",
+   "sweet shop"
+  ],
+  "direct_place_types": [
+   "cake_shop",
+   "bakery"
+  ],
+  "anchor_weights": {
+   "offices": 0.2,
+   "education": 0.2,
+   "transit": 0.2,
+   "hospitals": 0.2,
+   "parking": 0.2
+  },
+  "target_age_range": {
+   "min": 20,
+   "max": 39
+  },
+  "rationale": "Mock engine preset for this business type."
+ },
+ "data_quality": {
+  "census": "ok",
+  "osm": "partial",
+  "places": "failed",
+  "notes": [
+   "Google Places data is unavailable: competitor counts and the X score are NA.",
+   "OpenStreetMap could not provide: offices, transit (NA). Y uses the other categories only.",
+   "Sample-data mode: competitors come from one recorded “cake shop” search (4 places); no substitute search was recorded, so substitutes show 0.",
+   "The search area is the bounding box of the location, not the exact PIN boundary; population and density describe that box."
+  ]
+ },
+ "meta": {
+  "run_id": "6040f88cc8e0",
+  "generated_at": "2026-12-28T08:16:28Z",
+  "mode": "replay",
+  "engine": "mock",
+  "model": "mock-1",
+  "prompt_version": "p8d9306b4",
+  "scoring_version": 1,
+  "duration_ms": 44,
+  "places_requests": 0,
+  "llm_calls": 2,
+  "tokens_in": 392,
+  "tokens_out": 240,
+  "cost_usd": 0.0
+ }
+}

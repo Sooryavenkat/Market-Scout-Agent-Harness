@@ -1,0 +1,22 @@
+[
+ {
+  "run_id": "99b6263e127d",
+  "seq": 1,
+  "ts": "2026-12-28T08:16:28Z",
+  "stage": "run",
+  "type": "stage_started",
+  "message": "Validating input…",
+  "data": {}
+ },
+ {
+  "run_id": "99b6263e127d",
+  "seq": 2,
+  "ts": "2026-12-28T08:16:28Z",
+  "stage": "run",
+  "type": "error",
+  "message": "PIN code must be 6 digits and cannot start with 0.",
+  "data": {
+   "fatal": true
+  }
+ }
+]

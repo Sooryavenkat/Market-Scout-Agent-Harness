@@ -1,0 +1,601 @@
+[
+ {
+  "run_id": "a3062fa1779f",
+  "seq": 1,
+  "ts": "2026-12-28T08:16:28Z",
+  "stage": "run",
+  "type": "stage_started",
+  "message": "Validating input…",
+  "data": {}
+ },
+ {
+  "run_id": "a3062fa1779f",
+  "seq": 2,
+  "ts": "2026-12-28T08:16:28Z",
+  "stage": "osm",
+  "type": "stage_started",
+  "message": "Locating demo-ambiguous…",
+  "data": {
+   "step": "geocode"
+  }
+ },
+ {
+  "run_id": "a3062fa1779f",
+  "seq": 3,
+  "ts": "2026-12-28T08:16:28Z",
+  "stage": "osm",
+  "type": "tool_call",
+  "message": "osm.geocode_address",
+  "data": {
+   "tool": "osm.geocode_address"
+  }
+ },
+ {
+  "run_id": "a3062fa1779f",
+  "seq": 4,
+  "ts": "2026-12-28T08:16:28Z",
+  "stage": "osm",
+  "type": "tool_result",
+  "message": "osm.geocode_address ok",
+  "data": {
+   "tool": "osm.geocode_address",
+   "status": "ok",
+   "ms": 0,
+   "info": {
+    "candidates": 2
+   }
+  }
+ },
+ {
+  "run_id": "a3062fa1779f",
+  "seq": 5,
+  "ts": "2026-12-28T08:16:28Z",
+  "stage": "osm",
+  "type": "question",
+  "message": "“demo-ambiguous” matches several places. Which one?",
+  "data": {
+   "question": "Which place did you mean?",
+   "options": [
+    {
+     "id": 0,
+     "label": "Porur, Chennai (demo option A)"
+    },
+    {
+     "id": 1,
+     "label": "Porur, Tamil Nadu (demo option B)"
+    }
+   ]
+  }
+ },
+ {
+  "run_id": "a3062fa1779f",
+  "seq": 6,
+  "ts": "2026-12-28T08:16:28Z",
+  "stage": "osm",
+  "type": "layer_done",
+  "message": "Location found.",
+  "data": {
+   "status": "ok",
+   "step": "geocode",
+   "display_name": "Porur, Chennai (demo option A)"
+  }
+ },
+ {
+  "run_id": "a3062fa1779f",
+  "seq": 7,
+  "ts": "2026-12-28T08:16:28Z",
+  "stage": "run",
+  "type": "stage_started",
+  "message": "Planning searches for this business type…",
+  "data": {}
+ },
+ {
+  "run_id": "a3062fa1779f",
+  "seq": 8,
+  "ts": "2026-12-28T08:16:28Z",
+  "stage": "census",
+  "type": "stage_started",
+  "message": "Loading population and age data…",
+  "data": {}
+ },
+ {
+  "run_id": "a3062fa1779f",
+  "seq": 9,
+  "ts": "2026-12-28T08:16:28Z",
+  "stage": "census",
+  "type": "tool_call",
+  "message": "worldpop.stats",
+  "data": {
+   "tool": "worldpop.stats"
+  }
+ },
+ {
+  "run_id": "a3062fa1779f",
+  "seq": 10,
+  "ts": "2026-12-28T08:16:28Z",
+  "stage": "osm",
+  "type": "stage_started",
+  "message": "Mapping transit, offices, schools, hospitals and parking…",
+  "data": {}
+ },
+ {
+  "run_id": "a3062fa1779f",
+  "seq": 11,
+  "ts": "2026-12-28T08:16:28Z",
+  "stage": "osm",
+  "type": "tool_call",
+  "message": "osm.anchors",
+  "data": {
+   "tool": "osm.anchors"
+  }
+ },
+ {
+  "run_id": "a3062fa1779f",
+  "seq": 12,
+  "ts": "2026-12-28T08:16:28Z",
+  "stage": "places",
+  "type": "stage_started",
+  "message": "Finding competitors on Google Maps…",
+  "data": {}
+ },
+ {
+  "run_id": "a3062fa1779f",
+  "seq": 13,
+  "ts": "2026-12-28T08:16:28Z",
+  "stage": "places",
+  "type": "tool_call",
+  "message": "places.search_text",
+  "data": {
+   "tool": "places.search_text"
+  }
+ },
+ {
+  "run_id": "a3062fa1779f",
+  "seq": 14,
+  "ts": "2026-12-28T08:16:28Z",
+  "stage": "census",
+  "type": "tool_result",
+  "message": "worldpop.stats ok",
+  "data": {
+   "tool": "worldpop.stats",
+   "status": "ok",
+   "ms": 3,
+   "info": {
+    "population": 815813
+   }
+  }
+ },
+ {
+  "run_id": "a3062fa1779f",
+  "seq": 15,
+  "ts": "2026-12-28T08:16:28Z",
+  "stage": "census",
+  "type": "layer_done",
+  "message": "Loading population and age data: ok.",
+  "data": {
+   "status": "ok"
+  }
+ },
+ {
+  "run_id": "a3062fa1779f",
+  "seq": 16,
+  "ts": "2026-12-28T08:16:28Z",
+  "stage": "osm",
+  "type": "tool_result",
+  "message": "osm.anchors ok",
+  "data": {
+   "tool": "osm.anchors",
+   "status": "ok",
+   "ms": 8,
+   "info": {
+    "status": "partial",
+    "na": [
+     "offices",
+     "transit"
+    ]
+   }
+  }
+ },
+ {
+  "run_id": "a3062fa1779f",
+  "seq": 17,
+  "ts": "2026-12-28T08:16:28Z",
+  "stage": "osm",
+  "type": "warning",
+  "message": "Some OpenStreetMap categories are NA: offices, transit",
+  "data": {}
+ },
+ {
+  "run_id": "a3062fa1779f",
+  "seq": 18,
+  "ts": "2026-12-28T08:16:28Z",
+  "stage": "osm",
+  "type": "layer_done",
+  "message": "Mapping transit, offices, schools, hospitals and parking: partial.",
+  "data": {
+   "status": "partial"
+  }
+ },
+ {
+  "run_id": "a3062fa1779f",
+  "seq": 19,
+  "ts": "2026-12-28T08:16:28Z",
+  "stage": "places",
+  "type": "tool_result",
+  "message": "places.search_text ok",
+  "data": {
+   "tool": "places.search_text",
+   "status": "ok",
+   "ms": 13,
+   "info": {
+    "places": 4,
+    "pages": 2
+   }
+  }
+ },
+ {
+  "run_id": "a3062fa1779f",
+  "seq": 20,
+  "ts": "2026-12-28T08:16:28Z",
+  "stage": "places",
+  "type": "tool_call",
+  "message": "places.search_text",
+  "data": {
+   "tool": "places.search_text"
+  }
+ },
+ {
+  "run_id": "a3062fa1779f",
+  "seq": 21,
+  "ts": "2026-12-28T08:16:28Z",
+  "stage": "places",
+  "type": "tool_result",
+  "message": "places.search_text ok",
+  "data": {
+   "tool": "places.search_text",
+   "status": "ok",
+   "ms": 0,
+   "info": {
+    "places": 0,
+    "pages": 1
+   }
+  }
+ },
+ {
+  "run_id": "a3062fa1779f",
+  "seq": 22,
+  "ts": "2026-12-28T08:16:28Z",
+  "stage": "places",
+  "type": "tool_call",
+  "message": "places.search_text",
+  "data": {
+   "tool": "places.search_text"
+  }
+ },
+ {
+  "run_id": "a3062fa1779f",
+  "seq": 23,
+  "ts": "2026-12-28T08:16:28Z",
+  "stage": "places",
+  "type": "tool_result",
+  "message": "places.search_text ok",
+  "data": {
+   "tool": "places.search_text",
+   "status": "ok",
+   "ms": 0,
+   "info": {
+    "places": 0,
+    "pages": 1
+   }
+  }
+ },
+ {
+  "run_id": "a3062fa1779f",
+  "seq": 24,
+  "ts": "2026-12-28T08:16:28Z",
+  "stage": "places",
+  "type": "layer_done",
+  "message": "Finding competitors on Google Maps: ok.",
+  "data": {
+   "status": "ok"
+  }
+ },
+ {
+  "run_id": "a3062fa1779f",
+  "seq": 25,
+  "ts": "2026-12-28T08:16:28Z",
+  "stage": "scoring",
+  "type": "stage_started",
+  "message": "Computing metrics and X-Y-Z scores…",
+  "data": {}
+ },
+ {
+  "run_id": "a3062fa1779f",
+  "seq": 26,
+  "ts": "2026-12-28T08:16:28Z",
+  "stage": "scoring",
+  "type": "stage_started",
+  "message": "Writing the neighborhood summary…",
+  "data": {}
+ },
+ {
+  "run_id": "a3062fa1779f",
+  "seq": 27,
+  "ts": "2026-12-28T08:16:28Z",
+  "stage": "scoring",
+  "type": "layer_done",
+  "message": "Scores ready.",
+  "data": {
+   "status": "ok",
+   "step": "scoring"
+  }
+ },
+ {
+  "run_id": "a3062fa1779f",
+  "seq": 28,
+  "ts": "2026-12-28T08:16:28Z",
+  "stage": "run",
+  "type": "result",
+  "message": "Scan complete.",
+  "data": {
+   "query": {
+    "business_type": "Cake Shop",
+    "location_input": "demo-ambiguous",
+    "resolved": {
+     "display_name": "Porur, Chennai (demo option A)",
+     "lat": 13.0326892,
+     "lng": 80.1607634,
+     "bbox": [
+      12.9874806,
+      13.0778978,
+      80.1146548,
+      80.2068726
+     ]
+    }
+   },
+   "xyz_scores": {
+    "x_saturation_friction": 30.8,
+    "y_infrastructure_pull": 72.2,
+    "z_demographic_fit": 50.2
+   },
+   "xyz_status": {
+    "x": "ok",
+    "y": "partial",
+    "z": "ok"
+   },
+   "y_weights": {
+    "offices": 0.2,
+    "education": 0.2,
+    "transit": 0.2,
+    "hospitals": 0.2,
+    "parking": 0.2
+   },
+   "score_inputs": {
+    "area_km2": 100.67,
+    "population": 815813,
+    "density": 8104.2,
+    "target_age_share_pct": 34.7,
+    "competitors_direct": 4,
+    "competitors_substitute": 0,
+    "competitors_per_10k": 0.049,
+    "established_share_pct": 100.0,
+    "anchor_area_km2": 3.14,
+    "search_cap_hit": false,
+    "anchor_density": {
+     "offices": null,
+     "education": 1.91,
+     "transit": null,
+     "hospitals": 1.592,
+     "parking": 0.637
+    },
+    "anchor_count": {
+     "offices": null,
+     "education": 6,
+     "transit": null,
+     "hospitals": 5,
+     "parking": 2
+    }
+   },
+   "neighborhood_summary": {
+    "population": 815813,
+    "density_per_sq_km": 8104.2,
+    "target_age_share_pct": 34.7,
+    "land_use_mix": null,
+    "anchors": {
+     "offices": null,
+     "education": 6,
+     "transit": null,
+     "hospitals": 5,
+     "parking": 2
+    },
+    "anchor_radius_m": 1000,
+    "narrative": "About 815,813 people live in the search area (density 8,104 per km²). 34.7% of residents are in the target age band. Mapped anchors nearby: education 6, hospitals 5, parking 2. Not available (NA): offices, transit. 4 direct and 0 substitute competitors were found.",
+    "verdict_line": "Competition friction X 30.8, demand pull Y 72.2, demographic fit Z 50.2.",
+    "key_drivers": [
+     {
+      "metric": "competitors_per_10k",
+      "note": "Competitors per 10,000 residents: 0.05."
+     },
+     {
+      "metric": "established_share_pct",
+      "note": "Share of direct competitors that are established (percent): 100."
+     },
+     {
+      "metric": "target_age_share_pct",
+      "note": "Residents in the target age band (percent): 34.7."
+     }
+    ]
+   },
+   "competitors": [
+    {
+     "place_id": "ChIJYac13XJhUjoR-NbwjqvAlxg",
+     "name": "FB Cakes Porur",
+     "category": "Cake shop",
+     "types": [
+      "cake_shop",
+      "bakery",
+      "food_store",
+      "wholesaler",
+      "food",
+      "manufacturer",
+      "point_of_interest",
+      "store",
+      "service",
+      "establishment"
+     ],
+     "kind": "direct",
+     "street_address": "Near, MGR Flyover, opp. to indian bank, Nethaji Nagar, Ramakrishna Nagar, Porur, Chennai, Tamil Nadu 600116",
+     "lat": 13.034631599999999,
+     "lng": 80.15901149999999,
+     "rating": 4.3,
+     "review_count": 858,
+     "price_tier": "₹₹",
+     "price_range": "₹400–1600",
+     "business_status": "OPERATIONAL",
+     "google_maps_uri": "https://maps.google.com/?cid=1772096821463668472&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+     "website": "http://www.fbcakes.com/"
+    },
+    {
+     "place_id": "ChIJWdsj0nthUjoR1KJ1hjIFcRk",
+     "name": "Jee Boom Baa Cakes Porur",
+     "category": "Cake shop",
+     "types": [
+      "cake_shop",
+      "bakery",
+      "food_store",
+      "wholesaler",
+      "food",
+      "manufacturer",
+      "point_of_interest",
+      "store",
+      "service",
+      "establishment"
+     ],
+     "kind": "direct",
+     "street_address": "5/2, Trunk Rd, Ramakrishna Nagar, Porur, Chennai, Tamil Nadu 600116",
+     "lat": 13.0345243,
+     "lng": 80.15688250000001,
+     "rating": 4.8,
+     "review_count": 842,
+     "price_tier": "₹₹₹",
+     "price_range": "₹800–2000",
+     "business_status": "OPERATIONAL",
+     "google_maps_uri": "https://maps.google.com/?cid=1833252237878862548&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+     "website": "https://www.jeeboombaacakes.com/"
+    },
+    {
+     "place_id": "ChIJNzr_WwBhUjoRlYXakMDdj2w",
+     "name": "Theobroma Bakery and Cake Shop - Porur,Chennai",
+     "category": "Bakery",
+     "types": [
+      "bakery",
+      "cake_shop",
+      "cafe",
+      "pastry_shop",
+      "dessert_shop",
+      "confectionery",
+      "food_store",
+      "manufacturer",
+      "wholesaler",
+      "store",
+      "service",
+      "point_of_interest",
+      "food",
+      "establishment"
+     ],
+     "kind": "direct",
+     "street_address": "No 24, New, Trunk Rd, next to Go Gas, opposite State Bank Of India, Nethaji Nagar, Ramakrishna Nagar, Porur, Chennai, Tamil Nadu 600116",
+     "lat": 13.0346003,
+     "lng": 80.1587581,
+     "rating": 4.7,
+     "review_count": 698,
+     "price_tier": "₹₹",
+     "price_range": "₹200–1000",
+     "business_status": "OPERATIONAL",
+     "google_maps_uri": "https://maps.google.com/?cid=7822714896899540373&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+     "website": "https://order.theobroma.in/order/theobroma-porur-chennai"
+    },
+    {
+     "place_id": "ChIJ5____xthUjoR1vWeV35nqyc",
+     "name": "Cakes and Berrys",
+     "category": "Cake shop",
+     "types": [
+      "cake_shop",
+      "bakery",
+      "food_store",
+      "manufacturer",
+      "wholesaler",
+      "store",
+      "service",
+      "point_of_interest",
+      "food",
+      "establishment"
+     ],
+     "kind": "direct",
+     "street_address": "195, Trunk Rd, Indrani Nagar, Theru Veedhi Amman Koil Streets, Porur, Chennai, Tamil Nadu 600116",
+     "lat": 13.0336163,
+     "lng": 80.16084,
+     "rating": 4.3,
+     "review_count": 310,
+     "price_tier": null,
+     "price_range": null,
+     "business_status": "OPERATIONAL",
+     "google_maps_uri": "https://maps.google.com/?cid=2858492180830287318&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+     "website": null
+    }
+   ],
+   "expansion": {
+    "normalized_business_type": "cake shop",
+    "direct_queries": [
+     "cake shop",
+     "bakery"
+    ],
+    "substitute_queries": [
+     "dessert shop",
+     "sweet shop"
+    ],
+    "direct_place_types": [
+     "cake_shop",
+     "bakery"
+    ],
+    "anchor_weights": {
+     "offices": 0.2,
+     "education": 0.2,
+     "transit": 0.2,
+     "hospitals": 0.2,
+     "parking": 0.2
+    },
+    "target_age_range": {
+     "min": 20,
+     "max": 39
+    },
+    "rationale": "Mock engine preset for this business type."
+   },
+   "data_quality": {
+    "census": "ok",
+    "osm": "partial",
+    "places": "ok",
+    "notes": [
+     "OpenStreetMap could not provide: offices, transit (NA). Y uses the other categories only.",
+     "Sample-data mode: competitors come from one recorded “cake shop” search (4 places); no substitute search was recorded, so substitutes show 0.",
+     "The search area is the bounding box of the location, not the exact PIN boundary; population and density describe that box."
+    ]
+   },
+   "meta": {
+    "run_id": "a3062fa1779f",
+    "generated_at": "2026-12-28T08:16:28Z",
+    "mode": "replay",
+    "engine": "mock",
+    "model": "mock-1",
+    "prompt_version": "p8d9306b4",
+    "scoring_version": 1,
+    "duration_ms": 59,
+    "places_requests": 4,
+    "llm_calls": 2,
+    "tokens_in": 507,
+    "tokens_out": 240,
+    "cost_usd": 0.0
+   }
+  }
+ }
+]

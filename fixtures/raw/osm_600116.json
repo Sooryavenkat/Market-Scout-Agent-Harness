@@ -1,0 +1,1284 @@
+{
+ "geocode_address": {
+  "args": {
+   "address": "600116 India"
+  },
+  "isError": false,
+  "result": {
+   "place_id": 380795666,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "postcode_id": "Pin:600116",
+   "lat": "13.0326892",
+   "lon": "80.1607634",
+   "class": "place",
+   "type": "postcode",
+   "place_rank": 21,
+   "importance": 0.12000999999999995,
+   "addresstype": "postcode",
+   "name": "600116",
+   "display_name": "600116, Zone 11 Valasaravakkam, Chennai, Chennai Metropolitan Area, Maduravoyal, Chennai District, Tamil Nadu, India",
+   "boundingbox": [
+    "12.9874806",
+    "13.0778978",
+    "80.1146548",
+    "80.2068726"
+   ],
+   "coordinates": {
+    "latitude": 13.0326892,
+    "longitude": 80.1607634
+   }
+  }
+ },
+ "explore_area": {
+  "args": {
+   "latitude": 13.0326892,
+   "longitude": 80.1607634,
+   "radius": 1000
+  },
+  "isError": false,
+  "result": {
+   "query": {
+    "latitude": 13.0326892,
+    "longitude": 80.1607634,
+    "radius": 1000.0
+   },
+   "address": {
+    "place_id": 250413917,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 30623030,
+    "lat": "13.0325571",
+    "lon": "80.1607395",
+    "class": "highway",
+    "type": "residential",
+    "place_rank": 26,
+    "importance": 0.053406137941557914,
+    "addresstype": "residential",
+    "name": "",
+    "display_name": "Ward 153, Zone 11 Valasaravakkam, Chennai, Chennai Metropolitan Area, Maduravoyal, Chennai District, Tamil Nadu, 600116, India",
+    "address": {
+     "neighbourhood": "Ward 153",
+     "suburb": "Zone 11 Valasaravakkam",
+     "city": "Chennai",
+     "county": "Maduravoyal",
+     "state_district": "Chennai District",
+     "state": "Tamil Nadu",
+     "ISO3166-2-lvl4": "IN-TN",
+     "postcode": "600116",
+     "country": "India",
+     "country_code": "in"
+    },
+    "boundingbox": [
+     "13.0324851",
+     "13.0330011",
+     "80.1605105",
+     "80.1611373"
+    ]
+   },
+   "categories": {
+    "amenity": {
+     "police": [
+      {
+       "id": 370969674,
+       "name": "T15 SRMC PS",
+       "coordinates": {
+        "latitude": 13.0341993,
+        "longitude": 80.1602489
+       },
+       "type": "node",
+       "tags": {
+        "amenity": "police",
+        "name": "T15 SRMC PS"
+       }
+      },
+      {
+       "id": 1451946829,
+       "name": "Porur Police Station",
+       "coordinates": {
+        "latitude": 13.0343074,
+        "longitude": 80.1601292
+       },
+       "type": "node",
+       "tags": {
+        "amenity": "police",
+        "name": "Porur Police Station"
+       }
+      }
+     ],
+     "fuel": [
+      {
+       "id": 370972606,
+       "name": "Shell",
+       "coordinates": {
+        "latitude": 13.0310451,
+        "longitude": 80.1651264
+       },
+       "type": "node",
+       "tags": {
+        "amenity": "fuel",
+        "brand": "Shell",
+        "brand:wikidata": "Q110716465",
+        "created_by": "Potlatch 0.10f",
+        "name": "Shell"
+       }
+      },
+      {
+       "id": 11617869405,
+       "name": "Shell",
+       "coordinates": {
+        "latitude": 13.0312675,
+        "longitude": 80.1645244
+       },
+       "type": "node",
+       "tags": {
+        "amenity": "fuel",
+        "brand": "Shell",
+        "brand:wikidata": "Q110716465",
+        "compressed_air": "yes",
+        "name": "Shell"
+       }
+      }
+     ],
+     "restaurant": [
+      {
+       "id": 370972611,
+       "name": "Dominoes Pizza",
+       "coordinates": {
+        "latitude": 13.0316532,
+        "longitude": 80.1640666
+       },
+       "type": "node",
+       "tags": {
+        "amenity": "restaurant",
+        "name": "Dominoes Pizza"
+       }
+      },
+      {
+       "id": 5617370037,
+       "name": "Goly pav no 1",
+       "coordinates": {
+        "latitude": 13.0335073,
+        "longitude": 80.1610851
+       },
+       "type": "node",
+       "tags": {
+        "addr:city": "chennai",
+        "addr:street": "Mount Poonamallee Highway",
+        "amenity": "restaurant",
+        "capacity": "05",
+        "delivery": "yes",
+        "name": "Goly pav no 1",
+        "smoking": "no",
+        "takeaway": "yes"
+       }
+      }
+     ],
+     "atm": [
+      {
+       "id": 370972614,
+       "name": "Unnamed",
+       "coordinates": {
+        "latitude": 13.0330479,
+        "longitude": 80.161486
+       },
+       "type": "node",
+       "tags": {
+        "amenity": "atm",
+        "brand": "Karnataka Bank",
+        "brand:wikidata": "Q2042632",
+        "operator": "Karnataka Bank",
+        "operator:wikidata": "Q2042632"
+       }
+      }
+     ],
+     "hospital": [
+      {
+       "id": 2072479943,
+       "name": "JK Hospital",
+       "coordinates": {
+        "latitude": 13.0358564,
+        "longitude": 80.1644897
+       },
+       "type": "node",
+       "tags": {
+        "amenity": "hospital",
+        "emergency": "no",
+        "name": "JK Hospital"
+       }
+      },
+      {
+       "id": 6936386662,
+       "name": "Dr Agarwals Eye Hospital Ltd, Chennai",
+       "coordinates": {
+        "latitude": 13.0381353,
+        "longitude": 80.1619336
+       },
+       "type": "node",
+       "tags": {
+        "addr:district": "Kanchipuram",
+        "addr:full": "No 49, Aruot Road Porur Porur Chennai",
+        "addr:postcode": "600116",
+        "addr:state": "Tamil Nadu",
+        "amenity": "hospital",
+        "name": "Dr Agarwals Eye Hospital Ltd, Chennai",
+        "source": "OpenGovernmentData"
+       }
+      },
+      {
+       "id": 7257421549,
+       "name": "Chinna Porur Government Hospital",
+       "coordinates": {
+        "latitude": 13.0369528,
+        "longitude": 80.169935
+       },
+       "type": "node",
+       "tags": {
+        "addr:district": "Thiruvallur",
+        "addr:full": "Hospital Rd, Sairam Avenue, Valasaravakkam, Chennai",
+        "addr:postcode": "600089",
+        "addr:state": "Tamil Nadu",
+        "addr:subdistrict": "Ambattur",
+        "amenity": "hospital",
+        "name": "Chinna Porur Government Hospital",
+        "source": "OpenGovernmentData"
+       }
+      },
+      {
+       "id": 7257421589,
+       "name": "Parvathy Hospital",
+       "coordinates": {
+        "latitude": 13.036525,
+        "longitude": 80.1567342
+       },
+       "type": "node",
+       "tags": {
+        "addr:block": "Chennai Zone Xi",
+        "addr:district": "Chennai",
+        "addr:full": "Back Side Of Hotel Grand Residence, Karapakkam",
+        "addr:postcode": "600116",
+        "addr:state": "Tamil Nadu",
+        "amenity": "hospital",
+        "name": "Parvathy Hospital",
+        "source": "OpenGovernmentData"
+       }
+      },
+      {
+       "id": 8869350452,
+       "name": "Unnamed",
+       "coordinates": {
+        "latitude": 13.0381458,
+        "longitude": 80.1619363
+       },
+       "type": "node",
+       "tags": {
+        "amenity": "hospital",
+        "healthcare": "hospital"
+       }
+      }
+     ],
+     "place_of_worship": [
+      {
+       "id": 2734146675,
+       "name": "Unnamed",
+       "coordinates": {
+        "latitude": 13.0316689,
+        "longitude": 80.1537162
+       },
+       "type": "node",
+       "tags": {
+        "amenity": "place_of_worship",
+        "religion": "hindu"
+       }
+      },
+      {
+       "id": 4313244004,
+       "name": "Amman Temple",
+       "coordinates": {
+        "latitude": 13.0303206,
+        "longitude": 80.1592585
+       },
+       "type": "node",
+       "tags": {
+        "amenity": "place_of_worship",
+        "name": "Amman Temple",
+        "religion": "hindu"
+       }
+      },
+      {
+       "id": 4532141591,
+       "name": "Ramanatheeswar Temple - Guru Stalam",
+       "coordinates": {
+        "latitude": 13.0309356,
+        "longitude": 80.155619
+       },
+       "type": "node",
+       "tags": {
+        "amenity": "place_of_worship",
+        "name": "Ramanatheeswar Temple - Guru Stalam",
+        "religion": "hindu"
+       }
+      },
+      {
+       "id": 689507614,
+       "name": "Masjid-e-Mohammadia",
+       "coordinates": {},
+       "type": "way",
+       "tags": {
+        "addr:city": "Chennai",
+        "addr:postcode": "600116",
+        "addr:street": "Arcot Road, Porur",
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "denomination": "sunni",
+        "name": "Masjid-e-Mohammadia",
+        "religion": "muslim"
+       }
+      }
+     ],
+     "school": [
+      {
+       "id": 4315323191,
+       "name": "St.Johns MHSS",
+       "coordinates": {
+        "latitude": 13.0352427,
+        "longitude": 80.1609081
+       },
+       "type": "node",
+       "tags": {
+        "amenity": "school",
+        "name": "St.Johns MHSS"
+       }
+      },
+      {
+       "id": 4447073028,
+       "name": "Grace Matriculation Higher Secondary School",
+       "coordinates": {
+        "latitude": 13.0404737,
+        "longitude": 80.1545457
+       },
+       "type": "node",
+       "tags": {
+        "addr:city": "kanchipuram",
+        "addr:housenumber": "4/17",
+        "addr:postcode": "600116",
+        "addr:street": ", Kambar Street, Arunachalam Nagar, Karambakkam, Porur Kanchipuram",
+        "amenity": "school",
+        "name": "Grace Matriculation Higher Secondary School"
+       }
+      },
+      {
+       "id": 5992069281,
+       "name": "Rajiv School of Excellence Matriculation & Higher Secondary",
+       "coordinates": {
+        "latitude": 13.0383691,
+        "longitude": 80.1628252
+       },
+       "type": "node",
+       "tags": {
+        "addr:housenumber": "5/516-B",
+        "addr:street": "Sakthi sairam st, Ganapathy Nagar",
+        "amenity": "school",
+        "name": "Rajiv School of Excellence Matriculation & Higher Secondary"
+       }
+      },
+      {
+       "id": 670053470,
+       "name": "Porur Government High School",
+       "coordinates": {},
+       "type": "way",
+       "tags": {
+        "amenity": "school",
+        "name": "Porur Government High School"
+       }
+      },
+      {
+       "id": 1548276509,
+       "name": "Hussainy Schools & Home for Children",
+       "coordinates": {},
+       "type": "way",
+       "tags": {
+        "addr:city": "Chennai",
+        "addr:housenumber": "153",
+        "addr:postcode": "600089",
+        "addr:street": "Mount - Poonamallee - Avadi Road",
+        "amenity": "school",
+        "denomination": "shia",
+        "education": "school",
+        "name": "Hussainy Schools & Home for Children",
+        "religion": "muslim",
+        "website": "https://www.husainytrust.com/husainy-school/"
+       }
+      }
+     ],
+     "taxi": [
+      {
+       "id": 5992061070,
+       "name": "Thanga thalapathi auto nirutham",
+       "coordinates": {
+        "latitude": 13.0381257,
+        "longitude": 80.1627533
+       },
+       "type": "node",
+       "tags": {
+        "amenity": "taxi",
+        "name": "Thanga thalapathi auto nirutham"
+       }
+      }
+     ],
+     "parking": [
+      {
+       "id": 8869350460,
+       "name": "Unnamed",
+       "coordinates": {
+        "latitude": 13.0378865,
+        "longitude": 80.1617222
+       },
+       "type": "node",
+       "tags": {
+        "amenity": "parking"
+       }
+      },
+      {
+       "id": 1548276508,
+       "name": "Unnamed",
+       "coordinates": {},
+       "type": "way",
+       "tags": {
+        "access": "customers",
+        "amenity": "parking",
+        "fee": "no",
+        "parking": "surface"
+       }
+      }
+     ],
+     "university": [
+      {
+       "id": 10266877855,
+       "name": "R Square Academy for Tnpsc, Tnusrb SI, Tet, Police, Ssc, Rrb, Bank Exam Coaching Centre",
+       "coordinates": {
+        "latitude": 13.0307877,
+        "longitude": 80.1638766
+       },
+       "type": "node",
+       "tags": {
+        "addr:city": "porur",
+        "addr:housenumber": "42-5",
+        "addr:postcode": "600116",
+        "addr:street": "somasundaram Avenue, Mugalivakkam, Chennai, Tamil Nadu",
+        "amenity": "university",
+        "internet_access": "yes",
+        "name": "R Square Academy for Tnpsc, Tnusrb SI, Tet, Police, Ssc, Rrb, Bank Exam Coaching Centre",
+        "website": "https://www.rsquareacademy.in/tnpsc-coaching-center/"
+       }
+      }
+     ],
+     "cafe": [
+      {
+       "id": 12174455952,
+       "name": "Starbucks",
+       "coordinates": {
+        "latitude": 13.0295743,
+        "longitude": 80.1688888
+       },
+       "type": "node",
+       "tags": {
+        "air_conditioning": "yes",
+        "amenity": "cafe",
+        "brand": "Starbucks",
+        "brand:wikidata": "Q37158",
+        "cuisine": "coffee_shop",
+        "indoor_seating": "yes",
+        "name": "Starbucks",
+        "official_name": "Starbucks Coffee",
+        "opening_hours": "Mo-Sa 08:00-18:00",
+        "outdoor_seating": "no",
+        "takeaway": "yes"
+       }
+      }
+     ],
+     "fast_food": [
+      {
+       "id": 14053624283,
+       "name": "Domino's",
+       "coordinates": {
+        "latitude": 13.0295412,
+        "longitude": 80.1689667
+       },
+       "type": "node",
+       "tags": {
+        "air_conditioning": "yes",
+        "amenity": "fast_food",
+        "brand": "Domino's",
+        "brand:wikidata": "Q839466",
+        "cuisine": "pizza",
+        "diet:vegetarian": "yes",
+        "indoor_seating": "yes",
+        "name": "Domino's",
+        "outdoor_seating": "no",
+        "takeaway": "yes"
+       }
+      }
+     ],
+     "bar": [
+      {
+       "id": 1052399231,
+       "name": "Unnamed",
+       "coordinates": {},
+       "type": "way",
+       "tags": {
+        "amenity": "bar",
+        "building": "yes"
+       }
+      }
+     ]
+    },
+    "shop": {
+     "department_store": [
+      {
+       "id": 4313246197,
+       "name": "Muthu Stores",
+       "coordinates": {
+        "latitude": 13.0294749,
+        "longitude": 80.1590885
+       },
+       "type": "node",
+       "tags": {
+        "name": "Muthu Stores",
+        "shop": "department_store"
+       }
+      },
+      {
+       "id": 4315325991,
+       "name": "Raja Stores",
+       "coordinates": {
+        "latitude": 13.029866,
+        "longitude": 80.1592223
+       },
+       "type": "node",
+       "tags": {
+        "name": "Raja Stores",
+        "shop": "department_store"
+       }
+      }
+     ],
+     "laundry": [
+      {
+       "id": 4597310791,
+       "name": "Unnamed",
+       "coordinates": {
+        "latitude": 13.0298135,
+        "longitude": 80.1592166
+       },
+       "type": "node",
+       "tags": {
+        "name:en": "Iron shop",
+        "shop": "laundry"
+       }
+      }
+     ],
+     "hardware": [
+      {
+       "id": 5617358175,
+       "name": "Shanmugam hardwards",
+       "coordinates": {
+        "latitude": 13.0335119,
+        "longitude": 80.1609976
+       },
+       "type": "node",
+       "tags": {
+        "addr:city": "chennai",
+        "addr:street": "Mount Poonamallee Highway",
+        "name": "Shanmugam hardwards",
+        "payment:cash": "yes",
+        "shop": "hardware"
+       }
+      }
+     ],
+     "tea": [
+      {
+       "id": 5617358645,
+       "name": "KL tea shop",
+       "coordinates": {
+        "latitude": 13.033781,
+        "longitude": 80.1611156
+       },
+       "type": "node",
+       "tags": {
+        "addr:city": "chennai",
+        "addr:street": "Mount Poonamallee Highway",
+        "name": "KL tea shop",
+        "payment:cash": "yes",
+        "shop": "tea"
+       }
+      },
+      {
+       "id": 5617375065,
+       "name": "udhyam snacs",
+       "coordinates": {
+        "latitude": 13.0335256,
+        "longitude": 80.1610623
+       },
+       "type": "node",
+       "tags": {
+        "addr:city": "chennai",
+        "addr:street": "Mount Poonamallee Highway",
+        "name": "udhyam snacs",
+        "payment:cash": "yes",
+        "shop": "tea"
+       }
+      }
+     ],
+     "travel_agency": [
+      {
+       "id": 5617381388,
+       "name": "PA travells",
+       "coordinates": {
+        "latitude": 13.0335511,
+        "longitude": 80.1610248
+       },
+       "type": "node",
+       "tags": {
+        "addr:city": "chennai",
+        "addr:street": "Mount Poonamallee Highway",
+        "name": "PA travells",
+        "shop": "travel_agency"
+       }
+      }
+     ],
+     "motorcycle": [
+      {
+       "id": 5617386671,
+       "name": "RM MOTTERS",
+       "coordinates": {
+        "latitude": 13.0335472,
+        "longitude": 80.1610429
+       },
+       "type": "node",
+       "tags": {
+        "addr:city": "chennai",
+        "addr:street": "Mount Poonamallee Highway",
+        "name": "RM MOTTERS",
+        "payment:cash": "yes",
+        "shop": "motorcycle"
+       }
+      }
+     ],
+     "dry_cleaning": [
+      {
+       "id": 5617393094,
+       "name": "S.S powre laundry",
+       "coordinates": {
+        "latitude": 13.0335661,
+        "longitude": 80.1610315
+       },
+       "type": "node",
+       "tags": {
+        "addr:city": "chennai",
+        "addr:street": "Mount Poonamallee Highway",
+        "name": "S.S powre laundry",
+        "payment:cash": "yes",
+        "shop": "dry_cleaning"
+       }
+      }
+     ],
+     "mobile_phone": [
+      {
+       "id": 6185886875,
+       "name": "The Chennai Mobiles",
+       "coordinates": {
+        "latitude": 13.0346921,
+        "longitude": 80.1555739
+       },
+       "type": "node",
+       "tags": {
+        "name": "The Chennai Mobiles",
+        "shop": "mobile_phone"
+       }
+      }
+     ],
+     "jewelry": [
+      {
+       "id": 7089384556,
+       "name": "Super Saravana Jewellery",
+       "coordinates": {
+        "latitude": 13.032264,
+        "longitude": 80.1639549
+       },
+       "type": "node",
+       "tags": {
+        "name": "Super Saravana Jewellery",
+        "shop": "jewelry"
+       }
+      }
+     ],
+     "mall": [
+      {
+       "id": 8869350454,
+       "name": "Unnamed",
+       "coordinates": {
+        "latitude": 13.03833,
+        "longitude": 80.1617888
+       },
+       "type": "node",
+       "tags": {
+        "shop": "mall"
+       }
+      },
+      {
+       "id": 8869350458,
+       "name": "Unnamed",
+       "coordinates": {
+        "latitude": 13.0379485,
+        "longitude": 80.161715
+       },
+       "type": "node",
+       "tags": {
+        "shop": "mall"
+       }
+      }
+     ],
+     "yes": [
+      {
+       "id": 8869350455,
+       "name": "Unnamed",
+       "coordinates": {
+        "latitude": 13.0383339,
+        "longitude": 80.1621334
+       },
+       "type": "node",
+       "tags": {
+        "shop": "yes"
+       }
+      }
+     ],
+     "clothes": [
+      {
+       "id": 12960549209,
+       "name": "Trends",
+       "coordinates": {
+        "latitude": 13.0283365,
+        "longitude": 80.1697849
+       },
+       "type": "node",
+       "tags": {
+        "brand": "Reliance Trends",
+        "clothes": "women;men;children",
+        "name": "Trends",
+        "opening_hours": "Mo-Su 10:00-21:00",
+        "shop": "clothes"
+       }
+      },
+      {
+       "id": 14081768200,
+       "name": "Lifestyle",
+       "coordinates": {
+        "latitude": 13.0287406,
+        "longitude": 80.1693823
+       },
+       "type": "node",
+       "tags": {
+        "brand": "Lifestyle",
+        "brand:wikidata": "Q6545496",
+        "name": "Lifestyle",
+        "shop": "clothes"
+       }
+      }
+     ]
+    },
+    "tourism": {
+     "hotel": [
+      {
+       "id": 6953494396,
+       "name": "Hotel Varsha",
+       "coordinates": {
+        "latitude": 13.0256613,
+        "longitude": 80.1697502
+       },
+       "type": "node",
+       "tags": {
+        "addr:housenumber": "45",
+        "addr:street": "Second main road, Sabari nagar, Porur, Chennai: 600 116",
+        "description": "Home food",
+        "name": "Hotel Varsha",
+        "opening_hours": "Mo-Su 10:00-22:00",
+        "tourism": "hotel"
+       }
+      }
+     ]
+    },
+    "leisure": {
+     "fitness_centre": [
+      {
+       "id": 12960549207,
+       "name": "Solid Fitness",
+       "coordinates": {
+        "latitude": 13.028411,
+        "longitude": 80.169929
+       },
+       "type": "node",
+       "tags": {
+        "leisure": "fitness_centre",
+        "name": "Solid Fitness",
+        "opening_hours": "Mo-Su 06:00-21:00",
+        "website": "https://www.solidfitness.co.in/"
+       }
+      }
+     ],
+     "park": [
+      {
+       "id": 544339230,
+       "name": "GCC Park, Porur",
+       "coordinates": {},
+       "type": "way",
+       "tags": {
+        "alt_name": "Porur Park",
+        "leisure": "park",
+        "name": "GCC Park, Porur"
+       }
+      },
+      {
+       "id": 764195228,
+       "name": "Ramasamy Nagar Children Park",
+       "coordinates": {},
+       "type": "way",
+       "tags": {
+        "addr:city": "Chennai",
+        "addr:postcode": "600116",
+        "addr:street": "Ramasamy Nagar Main Road",
+        "leisure": "park",
+        "name": "Ramasamy Nagar Children Park",
+        "opening_hours": "sunrise-sunset"
+       }
+      }
+     ],
+     "playground": [
+      {
+       "id": 587556321,
+       "name": "Children s PLayground",
+       "coordinates": {},
+       "type": "way",
+       "tags": {
+        "leisure": "playground",
+        "name": "Children s PLayground"
+       }
+      }
+     ],
+     "swimming_pool": [
+      {
+       "id": 587556325,
+       "name": "Unnamed",
+       "coordinates": {},
+       "type": "way",
+       "tags": {
+        "leisure": "swimming_pool"
+       }
+      }
+     ]
+    },
+    "natural": {
+     "tree": [
+      {
+       "id": 11002427709,
+       "name": "Unnamed",
+       "coordinates": {
+        "latitude": 13.0285833,
+        "longitude": 80.1683463
+       },
+       "type": "node",
+       "tags": {
+        "natural": "tree"
+       }
+      },
+      {
+       "id": 11002427710,
+       "name": "Unnamed",
+       "coordinates": {
+        "latitude": 13.0287578,
+        "longitude": 80.1680049
+       },
+       "type": "node",
+       "tags": {
+        "natural": "tree"
+       }
+      },
+      {
+       "id": 11002427711,
+       "name": "Unnamed",
+       "coordinates": {
+        "latitude": 13.0289159,
+        "longitude": 80.1680759
+       },
+       "type": "node",
+       "tags": {
+        "natural": "tree"
+       }
+      },
+      {
+       "id": 11002427712,
+       "name": "Unnamed",
+       "coordinates": {
+        "latitude": 13.0289817,
+        "longitude": 80.1681908
+       },
+       "type": "node",
+       "tags": {
+        "natural": "tree"
+       }
+      },
+      {
+       "id": 11002427713,
+       "name": "Unnamed",
+       "coordinates": {
+        "latitude": 13.0290821,
+        "longitude": 80.1680539
+       },
+       "type": "node",
+       "tags": {
+        "natural": "tree"
+       }
+      },
+      {
+       "id": 11002427714,
+       "name": "Unnamed",
+       "coordinates": {
+        "latitude": 13.029334,
+        "longitude": 80.1678715
+       },
+       "type": "node",
+       "tags": {
+        "natural": "tree"
+       }
+      },
+      {
+       "id": 11002427715,
+       "name": "Unnamed",
+       "coordinates": {
+        "latitude": 13.0292221,
+        "longitude": 80.1677971
+       },
+       "type": "node",
+       "tags": {
+        "natural": "tree"
+       }
+      },
+      {
+       "id": 11002427716,
+       "name": "Unnamed",
+       "coordinates": {
+        "latitude": 13.029441,
+        "longitude": 80.1674119
+       },
+       "type": "node",
+       "tags": {
+        "natural": "tree"
+       }
+      },
+      {
+       "id": 11002427717,
+       "name": "Unnamed",
+       "coordinates": {
+        "latitude": 13.0297209,
+        "longitude": 80.1673747
+       },
+       "type": "node",
+       "tags": {
+        "natural": "tree"
+       }
+      },
+      {
+       "id": 11002427718,
+       "name": "Unnamed",
+       "coordinates": {
+        "latitude": 13.0293472,
+        "longitude": 80.166959
+       },
+       "type": "node",
+       "tags": {
+        "natural": "tree"
+       }
+      },
+      {
+       "id": 11002427719,
+       "name": "Unnamed",
+       "coordinates": {
+        "latitude": 13.0298032,
+        "longitude": 80.1670182
+       },
+       "type": "node",
+       "tags": {
+        "natural": "tree"
+       }
+      },
+      {
+       "id": 11002427720,
+       "name": "Unnamed",
+       "coordinates": {
+        "latitude": 13.0299908,
+        "longitude": 80.1671787
+       },
+       "type": "node",
+       "tags": {
+        "natural": "tree"
+       }
+      },
+      {
+       "id": 11002427721,
+       "name": "Unnamed",
+       "coordinates": {
+        "latitude": 13.0301275,
+        "longitude": 80.1669219
+       },
+       "type": "node",
+       "tags": {
+        "natural": "tree"
+       }
+      },
+      {
+       "id": 11002427722,
+       "name": "Unnamed",
+       "coordinates": {
+        "latitude": 13.0300122,
+        "longitude": 80.1668796
+       },
+       "type": "node",
+       "tags": {
+        "natural": "tree"
+       }
+      },
+      {
+       "id": 11002427723,
+       "name": "Unnamed",
+       "coordinates": {
+        "latitude": 13.0299332,
+        "longitude": 80.1668475
+       },
+       "type": "node",
+       "tags": {
+        "natural": "tree"
+       }
+      },
+      {
+       "id": 11002427724,
+       "name": "Unnamed",
+       "coordinates": {
+        "latitude": 13.0298246,
+        "longitude": 80.166763
+       },
+       "type": "node",
+       "tags": {
+        "natural": "tree"
+       }
+      },
+      {
+       "id": 11002427754,
+       "name": "Unnamed",
+       "coordinates": {
+        "latitude": 13.0266233,
+        "longitude": 80.1672165
+       },
+       "type": "node",
+       "tags": {
+        "natural": "tree"
+       }
+      },
+      {
+       "id": 11002427755,
+       "name": "Unnamed",
+       "coordinates": {
+        "latitude": 13.0258838,
+        "longitude": 80.1678388
+       },
+       "type": "node",
+       "tags": {
+        "natural": "tree"
+       }
+      },
+      {
+       "id": 11002427756,
+       "name": "Unnamed",
+       "coordinates": {
+        "latitude": 13.0256617,
+        "longitude": 80.1650814
+       },
+       "type": "node",
+       "tags": {
+        "natural": "tree"
+       }
+      },
+      {
+       "id": 11002427757,
+       "name": "Unnamed",
+       "coordinates": {
+        "latitude": 13.0260602,
+        "longitude": 80.1651565
+       },
+       "type": "node",
+       "tags": {
+        "natural": "tree"
+       }
+      },
+      {
+       "id": 11002427758,
+       "name": "Unnamed",
+       "coordinates": {
+        "latitude": 13.0256904,
+        "longitude": 80.1648883
+       },
+       "type": "node",
+       "tags": {
+        "natural": "tree"
+       }
+      },
+      {
+       "id": 11002427759,
+       "name": "Unnamed",
+       "coordinates": {
+        "latitude": 13.0278096,
+        "longitude": 80.1669889
+       },
+       "type": "node",
+       "tags": {
+        "natural": "tree"
+       }
+      }
+     ],
+     "water": [
+      {
+       "id": 23633592,
+       "name": "Porur Lake",
+       "coordinates": {},
+       "type": "way",
+       "tags": {
+        "name": "Porur Lake",
+        "natural": "water",
+        "water": "lake",
+        "wikidata": "Q5185746",
+        "wikipedia": "en:Porur Lake"
+       }
+      },
+      {
+       "id": 231391877,
+       "name": "Porur Pond",
+       "coordinates": {},
+       "type": "way",
+       "tags": {
+        "name": "Porur Pond",
+        "natural": "water"
+       }
+      }
+     ]
+    },
+    "historic": {},
+    "public_transport": {}
+   },
+   "total_features": 74,
+   "timestamp": "2026-12-28T13:15:13.235643"
+  }
+ },
+ "analyze_neighborhood": {
+  "args": {
+   "latitude": 13.0326892,
+   "longitude": 80.1607634,
+   "radius": 1000
+  },
+  "isError": false,
+  "result": {
+   "location": {
+    "coordinates": {
+     "latitude": 13.0326892,
+     "longitude": 80.1607634
+    },
+    "address": "Ward 153, Zone 11 Valasaravakkam, Chennai, Chennai Metropolitan Area, Maduravoyal, Chennai District, Tamil Nadu, 600116, India"
+   },
+   "scores": {
+    "overall": 0.0,
+    "walkability": 0,
+    "categories": {
+     "groceries": 0,
+     "restaurants": 0,
+     "healthcare": 0,
+     "education": 0,
+     "public_transport": 0,
+     "parks": 0,
+     "sports": 0,
+     "entertainment": 0,
+     "shopping": 0,
+     "services": 0
+    }
+   },
+   "categories": {
+    "groceries": {
+     "error": "Cannot connect to host overpass.openstreetmap.fr:443 ssl:default [The semaphore timeout period has expired]"
+    },
+    "restaurants": {
+     "error": "Cannot connect to host overpass.openstreetmap.fr:443 ssl:default [The semaphore timeout period has expired]"
+    },
+    "healthcare": {
+     "error": "Cannot connect to host overpass.openstreetmap.fr:443 ssl:default [The semaphore timeout period has expired]"
+    },
+    "education": {
+     "error": "Cannot connect to host overpass.openstreetmap.fr:443 ssl:default [The semaphore timeout period has expired]"
+    },
+    "public_transport": {
+     "error": "Cannot connect to host overpass.openstreetmap.fr:443 ssl:default [The semaphore timeout period has expired]"
+    },
+    "parks": {
+     "error": "Cannot connect to host overpass.openstreetmap.fr:443 ssl:default [The semaphore timeout period has expired]"
+    },
+    "sports": {
+     "error": "Cannot connect to host overpass.openstreetmap.fr:443 ssl:default [The semaphore timeout period has expired]"
+    },
+    "entertainment": {
+     "error": "Cannot connect to host overpass.openstreetmap.fr:443 ssl:default [The semaphore timeout period has expired]"
+    },
+    "shopping": {
+     "error": "Cannot connect to host overpass.openstreetmap.fr:443 ssl:default [The semaphore timeout period has expired]"
+    },
+    "services": {
+     "error": "Cannot connect to host overpass.openstreetmap.fr:443 ssl:default [The semaphore timeout period has expired]"
+    }
+   },
+   "analysis_radius": 1000.0,
+   "timestamp": "2026-12-28T13:18:59.651293"
+  }
+ },
+ "search_category": {
+  "args": {
+   "category": "office",
+   "min_latitude": 13.0126892,
+   "min_longitude": 80.1407634,
+   "max_latitude": 13.0526892,
+   "max_longitude": 80.18076339999999
+  },
+  "isError": true,
+  "result": "Error executing tool search_category: Cannot connect to host overpass.openstreetmap.fr:443 ssl:default [The semaphore timeout period has expired]"
+ },
+ "find_nearby_places": {
+  "args": {
+   "latitude": 13.0326892,
+   "longitude": 80.1607634,
+   "radius": 1000,
+   "limit": 5
+  },
+  "isError": true,
+  "result": "Error executing tool find_nearby_places: Cannot connect to host overpass.openstreetmap.fr:443 ssl:default [The semaphore timeout period has expired]"
+ },
+ "find_schools_nearby": {
+  "args": {
+   "latitude": 13.0326892,
+   "longitude": 80.1607634,
+   "radius": 1500
+  },
+  "isError": true,
+  "result": "Error executing tool find_schools_nearby: Cannot connect to host overpass.openstreetmap.fr:443 ssl:default [The semaphore timeout period has expired]"
+ },
+ "find_parking_facilities": {
+  "args": {
+   "latitude": 13.0326892,
+   "longitude": 80.1607634,
+   "radius": 1000
+  },
+  "isError": true,
+  "result": "Error executing tool find_parking_facilities: Cannot connect to host overpass.openstreetmap.fr:443 ssl:default [The semaphore timeout period has expired]"
+ }
+}

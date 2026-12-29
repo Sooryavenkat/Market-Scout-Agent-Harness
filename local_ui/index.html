@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Market Scout</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Ccircle cx='8' cy='8' r='6' fill='none' stroke='%232457d6' stroke-width='2'/%3E%3Ccircle cx='8' cy='8' r='2.5' fill='%232457d6'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="logo" aria-hidden="true">◎</span> Market Scout</div>
+  <span id="modeBadge" class="badge" hidden></span>
+</header>
+<main>
+  <section class="card prompt">
+    <form id="form" novalidate>
+      <div class="field">
+        <label for="bt">Business type</label>
+        <input id="bt" name="bt" list="btList" maxlength="60" autocomplete="off" placeholder="e.g. cake shop, dental clinic, gym">
+        <datalist id="btList"><option value="Cake Shop"><option value="Specialty Coffee Shop"><option value="Dental Clinic"><option value="Gym"><option value="Pharmacy"><option value="Bakery"></datalist>
+      </div>
+      <div class="field">
+        <label for="loc">PIN code or suburb</label>
+        <input id="loc" name="loc" maxlength="60" autocomplete="off" placeholder="e.g. 600116 or Porur, Chennai">
+      </div>
+      <div class="field">
+        <span class="lbl" id="lvlLabel">How precise?</span>
+        <div class="seg" role="radiogroup" aria-labelledby="lvlLabel">
+          <label><input type="radio" name="lvl" value="pin" checked> PIN code area</label>
+          <label><input type="radio" name="lvl" value="area"> Street / address</label>
+        </div>
+      </div>
+      <div id="areaFields" hidden>
+        <label for="area">Street, address or landmark (inside the PIN above)</label>
+        <input id="area" name="area" maxlength="80" autocomplete="off" placeholder="e.g. Jafferkhanpet or Ashok Pillar">
+        <p class="hint">Measured within 500 m to 2 km of this place (2 km standard). If it isn't found inside the PIN, the whole PIN area is used and the result says so.</p>
+      </div>
+      <div class="actions">
+        <button id="run" type="submit" class="primary">Run Market Scout Audit →</button>
+        <button id="cancel" type="button" class="ghost" hidden>Cancel</button>
+      </div>
+    </form>
+    <p id="formError" class="error" role="alert" hidden></p>
+    <p id="sampleHint" class="hint" hidden></p>
+    <details id="scenarios" class="hint" hidden>
+      <summary>Test scenarios (sample-data mode only)</summary>
+      <label>Simulate: <select id="scenario">
+        <option value="">Normal run</option>
+        <option value="census">WorldPop (census) fails</option>
+        <option value="osm">OpenStreetMap fails</option>
+        <option value="places">Google Places fails</option>
+        <option value="zero">Zero competitors</option>
+        <option value="llm">Language model unavailable</option>
+        <option value="ambiguous">Ambiguous suburb (picker demo)</option>
+      </select></label>
+    </details>
+  </section>
+
+  <section id="question" class="card" hidden>
+    <h2 id="qText"></h2><div id="qOptions" class="options"></div>
+  </section>
+
+  <section id="progress" class="card" hidden aria-live="polite">
+    <h2>Scan progress</h2>
+    <p id="runLine" class="muted"></p>
+    <ol id="stages" class="stages"></ol>
+    <details><summary>Activity log</summary><ul id="log" class="log"></ul></details>
+  </section>
+
+  <section id="conn" class="card warn" hidden>
+    <strong>Connection lost.</strong> <button id="retry" class="ghost" type="button">Retry</button>
+  </section>
+
+  <section id="results" hidden></section>
+
+</main>
+<div id="tip" class="tip" role="tooltip" hidden></div>
+<script src="/static/chart.js"></script>
+<script src="/static/app.js"></script>
+</body>
+</html>
